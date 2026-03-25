@@ -1,0 +1,54 @@
+.win{
+   height: 100%;
+    background-color: rgb(18, 18, 17);
+    border-radius: 0.75rem;
+    overflow: hidden;
+    color: whitesmoke;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+
+
+        .nav {
+            padding-inline: 0.75rem;
+            padding-block: 0.5rem;
+            display: flex;
+            gap:1.5rem;
+            align-items: center;
+            border-bottom: 1px solid whitesmoke;
+            .dots{
+                display: flex;
+                gap: 0.25em;
+            }
+            .dot{
+            height: 15px;
+            width: 15px;
+            background-color:white;
+            border-radius: 50%;
+            }
+            .red{
+                background-color: rgb(250, 77, 77);
+                cursor: pointer;
+
+            }
+            .green{
+                background-color: rgb(68, 237, 68);
+                
+            }
+            .yellow{
+                background-color: rgb(240, 240, 86);
+            }
+        
+        }
+        .main-c{
+            height: 100%;
+        }
+        *:-webkit-scrollbar{
+            width: 8px;
+
+            
+        }
+        *::-webkit-slider-thumb{
+            background-color: rgb(230, 157, 246);
+            border-radius: 4px;
+        }
+ }
